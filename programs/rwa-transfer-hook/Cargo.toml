@@ -1,0 +1,21 @@
+[package]
+name = "rwa-transfer-hook"
+version = "1.0.0"
+description = "Transfer hook program for RWA compliance"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "rwa_transfer_hook"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+
+[dependencies]
+anchor-lang = "0.30.0"
+anchor-spl = "0.30.0"
+solana-program = "~1.18.0"
